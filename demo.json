@@ -1,0 +1,9 @@
+[
+  {"id":"r01","workflow":"Returns","scope":"US retail","case":"Opened item","policy_revision":"v3","expected_action":"route_to_review","status":"approved","reviewer":"Reviewer A","source":"synthetic correction 001"},
+  {"id":"r02","workflow":" returns ","scope":"us retail","case":"opened  item","policy_revision":"v3","expected_action":"accept_return","status":"approved","reviewer":"Reviewer B","source":"synthetic correction 002"},
+  {"id":"r03","workflow":"Returns","scope":"US retail","case":"Opened item","policy_revision":"v3","expected_action":"route_to_review","status":"approved","reviewer":"Reviewer C","source":"synthetic correction 003"},
+  {"id":"r04","workflow":"Returns","scope":"US retail","case":"Opened item","policy_revision":"v2","expected_action":"accept_return","status":"approved","reviewer":"Reviewer A","source":"synthetic correction 004"},
+  {"id":"r05","workflow":"Returns","scope":"EU retail","case":"Opened item","policy_revision":"v3","expected_action":"accept_return","status":"approved","reviewer":"Reviewer D","source":"synthetic correction 005"},
+  {"id":"r06","workflow":"Returns","scope":"US retail","case":"Opened item","policy_revision":"v3","expected_action":"deny_return","status":"pending","reviewer":"Reviewer B","source":"synthetic draft correction 006"},
+  {"id":"r07","workflow":"Returns","scope":"US retail","case":"Unopened item","policy_revision":"v3","expected_action":"accept_return","status":"approved","reviewer":"Reviewer C","source":"synthetic correction 007"}
+]

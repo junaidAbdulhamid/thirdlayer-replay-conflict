@@ -1,0 +1,38 @@
+{
+  "status": "BLOCK",
+  "approved": 6,
+  "pending_excluded": 1,
+  "groups_checked": 4,
+  "conflict_count": 1,
+  "conflicts": [
+    {
+      "key": {
+        "workflow": "returns",
+        "scope": "us retail",
+        "case": "opened item",
+        "policy_revision": "v3"
+      },
+      "actions": {
+        "accept_return": [
+          {
+            "id": "r02",
+            "reviewer": "Reviewer B",
+            "source": "synthetic correction 002"
+          }
+        ],
+        "route_to_review": [
+          {
+            "id": "r01",
+            "reviewer": "Reviewer A",
+            "source": "synthetic correction 001"
+          },
+          {
+            "id": "r03",
+            "reviewer": "Reviewer C",
+            "source": "synthetic correction 003"
+          }
+        ]
+      }
+    }
+  ]
+}
